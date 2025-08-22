@@ -1,7 +1,7 @@
 // import componenets
-import Header from "./header.jsx"
+import Header from "./components/header.jsx"
 
-export default function App(){
+export default function app(){
   return (
     <>
       <Header/>
